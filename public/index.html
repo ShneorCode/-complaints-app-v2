@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מערכת להגשת תלונות אנונימיות</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>מערכת להגשת תלונות אנונימיות</h1>
+      <p class="description">
+        מערכת זו נועדה לאפשר לחיילים להגיש תלונות אנונימיות בנושאי לוגיסטיקה,
+        לימודים, או כל נושא אחר.
+      </p>
+      <div class="button-group">
+        <a href="./complaint.html" class="button">תלונה חדשה</a>
+      </div>
+
+      <hr />
+
+      <h2>כניסת מנהל</h2>
+      <form action="/admin" method="post" class="form-admin">
+        <input
+          type="password"
+          name="password"
+          required
+          placeholder="הכנס סיסמא"
+          class="input-field"
+        />
+        <button type="submit" class="button-admin">צפה בתלונות</button>
+      </form>
+    </div>
+  </body>
+</html>

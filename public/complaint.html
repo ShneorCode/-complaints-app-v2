@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>שליחת תלונה אנונימית</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>שליחת תלונה אנונימית</h1>
+      <form action="/submit" method="post" class="form-complaint">
+        <label for="category">נושא התלונה:</label>
+        <select name="category" id="category" required class="input-field">
+          <option value="לוגיסטיקה">לוגיסטיקה</option>
+          <option value="לימודים">לימודים</option>
+          <option value="נושא אחר">נושא אחר</option>
+        </select>
+
+        <label for="message">תוכן התלונה:</label>
+        <textarea
+          name="message"
+          id="message"
+          rows="10"
+          required
+          class="input-field"
+        ></textarea>
+        <button type="submit" class="button-submit">שלח תלונה</button>
+      </form>
+      <a href="/" class="back-link">חזרה לדף הבית</a>
+    </div>
+  </body>
+</html>
